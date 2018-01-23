@@ -10,7 +10,7 @@ _Note: this invalidates existing references to the old transform of the child_
 
 Remove _child_ from the GameObject's hierarchy. 
 
-### TransformRef& getTransform();
+### TransformRef& getTransform() const;
 
 Returns the GameObject's Transform.
 
