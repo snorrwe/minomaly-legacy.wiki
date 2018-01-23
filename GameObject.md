@@ -24,6 +24,6 @@ Returns a pointer to the created component.
 Finds a component of type TComponent and returns a pointer to it.
 Returns _nullptr_ if no such component was found.
 
-### GameObject* getParent();
+### GameObject* getParent() const;
 
 Returns the parent of the GameObject if any, or _nullptr_.
