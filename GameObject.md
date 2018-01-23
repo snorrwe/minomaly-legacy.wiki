@@ -26,4 +26,4 @@ Returns _nullptr_ if no such component was found.
 
 ### GameObject* getParent();
 
-Returns the parent of the GameObject if any, or nullptr.
+Returns the parent of the GameObject if any, or _nullptr_.
