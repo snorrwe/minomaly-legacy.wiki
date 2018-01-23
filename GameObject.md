@@ -14,12 +14,12 @@ Remove _child_ from the GameObject's hierarchy.
 
 Returns the GameObject's Transform.
 
-### TComponent* addComponent<TComponent>();
+### TComponent* addComponent\<TComponent>();
 
 Adds a component of type TComponent to the GameObject.
 Returns a pointer to the created component.
 
-### TComponent* getComponent<TComponent>() const;
+### TComponent* getComponent\<TComponent>() const;
 
 Finds a component of type TComponent and returns a pointer to it.
 Returns _nullptr_ if no such component was found.
